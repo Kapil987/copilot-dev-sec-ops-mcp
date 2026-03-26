@@ -1,0 +1,4 @@
+# Pinned dependencies currently in use by the application.
+requests==2.19.1
+flask==0.12
+django==2.2
