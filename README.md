@@ -2,7 +2,7 @@
 
 This repository implements a security-first Copilot workflow for code and dependency review.
 
-## Security Workflow
+## Updated Security Workflow
 
 1. Open a feature branch and raise a pull request.
 2. Request Copilot review for code-level findings.
